@@ -1,4 +1,4 @@
-✋ Real-Time Hand Tracking System – Part 1
+Real-Time Hand Tracking System – Part 1
 
 A real-time Hand Tracking application built using **HTML, CSS, JavaScript, and MediaPipe Hands**. The project uses a webcam to detect and track hand movements, identify finger positions, and display tracking information in real time.
 
